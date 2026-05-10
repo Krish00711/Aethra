@@ -1,0 +1,2520 @@
+{
+  "exercises": [
+    {
+      "id": "ex_001",
+      "name": "Barbell Squat",
+      "category": "strength",
+      "subcategory": "legs",
+      "muscleGroups": {
+        "primary": ["quadriceps", "glutes"],
+        "secondary": ["hamstrings", "core", "lower_back"]
+      },
+      "equipment": ["barbell", "squat_rack"],
+      "difficulty": "intermediate",
+      "workoutMode": ["gym"],
+      "instructions": [
+        "Stand with feet shoulder-width apart",
+        "Bar rested on upper traps",
+        "Brace core and take a deep breath",
+        "Push hips back and bend knees",
+        "Lower until thighs are parallel to floor",
+        "Drive through heels to return to start"
+      ],
+      "formTips": [
+        "Keep chest up throughout",
+        "Knees should track over toes",
+        "Do not let heels rise"
+      ],
+      "commonMistakes": [
+        "Rounding lower back",
+        "Knees caving inward",
+        "Not hitting parallel depth"
+      ],
+      "caloriesBurnedPerMinute": 8,
+      "isBodyweight": false,
+      "poseKeypoints": ["hip", "knee", "ankle"],
+      "injuryModifications": [
+        {
+          "injury": "knee",
+          "modification": "Replace with leg press or box squat"
+        },
+        {
+          "injury": "lower_back",
+          "modification": "Use goblet squat with lighter weight"
+        }
+      ],
+      "alternativeExercises": ["ex_005", "ex_013"],
+      "progressionExercise": "ex_007",
+      "regressionExercise": "ex_025"
+    },
+    {
+      "id": "ex_002",
+      "name": "Bench Press",
+      "category": "strength",
+      "subcategory": "chest",
+      "muscleGroups": {
+        "primary": ["chest", "triceps"],
+        "secondary": ["shoulders", "core"]
+      },
+      "equipment": ["barbell", "bench"],
+      "difficulty": "intermediate",
+      "workoutMode": ["gym"],
+      "instructions": [
+        "Lie on flat bench with feet on floor",
+        "Grip barbell slightly wider than shoulder-width",
+        "Lower bar to mid-chest",
+        "Press bar up to starting position",
+        "Elbows at 45-degree angle"
+      ],
+      "formTips": [
+        "Keep shoulder blades retracted",
+        "Full range of motion",
+        "Control the negative (lowering) portion"
+      ],
+      "commonMistakes": [
+        "Bouncing bar off chest",
+        "Elbows flaring excessively",
+        "Lifting hips off bench"
+      ],
+      "caloriesBurnedPerMinute": 7,
+      "isBodyweight": false,
+      "poseKeypoints": ["shoulder", "elbow", "wrist"],
+      "injuryModifications": [
+        {
+          "injury": "shoulder",
+          "modification": "Use neutral grip dumbbell press"
+        }
+      ],
+      "alternativeExercises": ["ex_003", "ex_024"],
+      "progressionExercise": "ex_003",
+      "regressionExercise": "ex_024"
+    },
+    {
+      "id": "ex_003",
+      "name": "Incline Dumbbell Press",
+      "category": "strength",
+      "subcategory": "chest",
+      "muscleGroups": {
+        "primary": ["upper_chest", "shoulders"],
+        "secondary": ["triceps", "core"]
+      },
+      "equipment": ["dumbbells", "incline_bench"],
+      "difficulty": "intermediate",
+      "workoutMode": ["gym"],
+      "instructions": [
+        "Set bench to 30-45 degree incline",
+        "Sit with dumbbells at shoulder height",
+        "Press dumbbells upward",
+        "Lower with control to shoulder height"
+      ],
+      "formTips": [
+        "Feet planted on ground",
+        "Controlled through full range",
+        "Neutral wrist position"
+      ],
+      "commonMistakes": [
+        "Excessive shoulder engagement",
+        "Arching back excessively",
+        "Uneven rep tempo"
+      ],
+      "caloriesBurnedPerMinute": 6.5,
+      "isBodyweight": false,
+      "poseKeypoints": ["shoulder", "elbow", "wrist"],
+      "injuryModifications": [
+        {
+          "injury": "shoulder",
+          "modification": "Reduce range of motion or lower weight"
+        }
+      ],
+      "alternativeExercises": ["ex_002", "ex_011"],
+      "progressionExercise": "ex_002",
+      "regressionExercise": "ex_024"
+    },
+    {
+      "id": "ex_004",
+      "name": "Shoulder Press",
+      "category": "strength",
+      "subcategory": "shoulders",
+      "muscleGroups": {
+        "primary": ["shoulders", "triceps"],
+        "secondary": ["upper_chest", "core"]
+      },
+      "equipment": ["barbell", "dumbbells"],
+      "difficulty": "intermediate",
+      "workoutMode": ["gym"],
+      "instructions": [
+        "Stand with feet hip-width apart",
+        "Hold barbell at shoulder height",
+        "Press overhead until arms are extended",
+        "Lower with control to shoulder height"
+      ],
+      "formTips": [
+        "Core engaged throughout",
+        "Neutral spine position",
+        "Full lockout at top"
+      ],
+      "commonMistakes": [
+        "Arching back excessively",
+        "Incomplete range of motion",
+        "Uneven pressing"
+      ],
+      "caloriesBurnedPerMinute": 6,
+      "isBodyweight": false,
+      "poseKeypoints": ["shoulder", "elbow", "wrist"],
+      "injuryModifications": [
+        {
+          "injury": "shoulder",
+          "modification": "Use lighter weight or switch to machine press"
+        }
+      ],
+      "alternativeExercises": ["ex_012", "ex_009"],
+      "progressionExercise": "ex_009",
+      "regressionExercise": "ex_012"
+    },
+    {
+      "id": "ex_005",
+      "name": "Leg Press",
+      "category": "strength",
+      "subcategory": "legs",
+      "muscleGroups": {
+        "primary": ["quadriceps", "glutes"],
+        "secondary": ["hamstrings", "core"]
+      },
+      "equipment": ["leg_press_machine"],
+      "difficulty": "beginner",
+      "workoutMode": ["gym"],
+      "instructions": [
+        "Sit in machine with back and head supported",
+        "Place feet shoulder-width apart on platform",
+        "Lower weight by bending knees",
+        "Drive through heels to return to start"
+      ],
+      "formTips": [
+        "Keep knees aligned with toes",
+        "Do not lock out knees at top",
+        "Lower until knees at 90 degrees"
+      ],
+      "commonMistakes": [
+        "Knees extending past toes",
+        "Lower back rounding off seat",
+        "Too heavy weight"
+      ],
+      "caloriesBurnedPerMinute": 7,
+      "isBodyweight": false,
+      "poseKeypoints": ["hip", "knee", "ankle"],
+      "injuryModifications": [
+        {
+          "injury": "knee",
+          "modification": "Reduce depth or use lighter weight"
+        }
+      ],
+      "alternativeExercises": ["ex_001", "ex_013"],
+      "progressionExercise": "ex_001",
+      "regressionExercise": "ex_013"
+    },
+    {
+      "id": "ex_006",
+      "name": "Romanian Deadlift",
+      "category": "strength",
+      "subcategory": "legs",
+      "muscleGroups": {
+        "primary": ["hamstrings", "glutes"],
+        "secondary": ["lower_back", "core"]
+      },
+      "equipment": ["barbell", "dumbbells"],
+      "difficulty": "intermediate",
+      "workoutMode": ["gym"],
+      "instructions": [
+        "Stand with feet hip-width apart",
+        "Hold barbell with overhand grip",
+        "Hinge at hips while keeping knees slightly bent",
+        "Lower bar down front of legs with straight back",
+        "Return to start by driving hips forward"
+      ],
+      "formTips": [
+        "Maintain natural spine curve",
+        "Keep bar close to body",
+        "Feel stretch in hamstrings at bottom"
+      ],
+      "commonMistakes": [
+        "Rounding lower back",
+        "Knees bending too much",
+        "Bar drifting away from body"
+      ],
+      "caloriesBurnedPerMinute": 7.5,
+      "isBodyweight": false,
+      "poseKeypoints": ["hip", "knee", "ankle"],
+      "injuryModifications": [
+        {
+          "injury": "lower_back",
+          "modification": "Reduce range of motion or lighten weight"
+        }
+      ],
+      "alternativeExercises": ["ex_001", "ex_014"],
+      "progressionExercise": "ex_001",
+      "regressionExercise": "ex_028"
+    },
+    {
+      "id": "ex_007",
+      "name": "Lateral Raises",
+      "category": "strength",
+      "subcategory": "shoulders",
+      "muscleGroups": {
+        "primary": ["lateral_deltoids"],
+        "secondary": ["front_deltoids", "core"]
+      },
+      "equipment": ["dumbbells"],
+      "difficulty": "beginner",
+      "workoutMode": ["gym"],
+      "instructions": [
+        "Stand with feet hip-width apart, dumbbells at sides",
+        "Slight bend in elbows",
+        "Raise dumbbells out to sides until shoulder height",
+        "Lower with control back to start"
+      ],
+      "formTips": [
+        "Elbows slightly higher than wrists",
+        "Controlled motion throughout",
+        "Minimal momentum"
+      ],
+      "commonMistakes": [
+        "Using too much weight",
+        "Swinging dumbbells up",
+        "Raising arms too high"
+      ],
+      "caloriesBurnedPerMinute": 4,
+      "isBodyweight": false,
+      "poseKeypoints": ["shoulder", "elbow", "wrist"],
+      "injuryModifications": [
+        {
+          "injury": "shoulder",
+          "modification": "Reduce range of motion to 90 degrees"
+        }
+      ],
+      "alternativeExercises": ["ex_012", "ex_008"],
+      "progressionExercise": "ex_008",
+      "regressionExercise": "ex_012"
+    },
+    {
+      "id": "ex_008",
+      "name": "Lat Pulldown",
+      "category": "strength",
+      "subcategory": "back",
+      "muscleGroups": {
+        "primary": ["latissimus_dorsi", "biceps"],
+        "secondary": ["core", "shoulders"]
+      },
+      "equipment": ["cable_machine", "pulldown_bar"],
+      "difficulty": "beginner",
+      "workoutMode": ["gym"],
+      "instructions": [
+        "Sit at machine with thigh pad secure",
+        "Grip bar slightly wider than shoulder-width",
+        "Pull bar down to upper chest",
+        "Return to start with control"
+      ],
+      "formTips": [
+        "Keep torso upright throughout",
+        "Squeeze shoulder blades together",
+        "Lead with elbows not hands"
+      ],
+      "commonMistakes": [
+        "Leaning back excessively",
+        "Partial range of motion",
+        "Using lower back instead of lats"
+      ],
+      "caloriesBurnedPerMinute": 5.5,
+      "isBodyweight": false,
+      "poseKeypoints": ["shoulder", "elbow", "wrist"],
+      "injuryModifications": [
+        {
+          "injury": "shoulder",
+          "modification": "Use narrower grip or lighter weight"
+        }
+      ],
+      "alternativeExercises": ["ex_010", "ex_028"],
+      "progressionExercise": "ex_010",
+      "regressionExercise": "ex_036"
+    },
+    {
+      "id": "ex_009",
+      "name": "Seated Row",
+      "category": "strength",
+      "subcategory": "back",
+      "muscleGroups": {
+        "primary": ["back", "biceps"],
+        "secondary": ["shoulders", "core"]
+      },
+      "equipment": ["cable_machine", "chest_pad"],
+      "difficulty": "beginner",
+      "workoutMode": ["gym"],
+      "instructions": [
+        "Sit upright with chest against pad",
+        "Reach forward and grab handles",
+        "Pull handles toward chest squeezing back",
+        "Extend arms with control"
+      ],
+      "formTips": [
+        "Keep chest against pad",
+        "Pull elbows back, not hands",
+        "Squeeze back muscles at peak contraction"
+      ],
+      "commonMistakes": [
+        "Rounding shoulders forward",
+        "Incomplete range of motion",
+        "Using arms instead of back"
+      ],
+      "caloriesBurnedPerMinute": 5,
+      "isBodyweight": false,
+      "poseKeypoints": ["shoulder", "elbow", "wrist"],
+      "injuryModifications": [
+        {
+          "injury": "shoulder",
+          "modification": "Reduce range or lighten weight"
+        }
+      ],
+      "alternativeExercises": ["ex_008", "ex_010"],
+      "progressionExercise": "ex_010",
+      "regressionExercise": "ex_008"
+    },
+    {
+      "id": "ex_010",
+      "name": "Barbell Row",
+      "category": "strength",
+      "subcategory": "back",
+      "muscleGroups": {
+        "primary": ["back", "biceps"],
+        "secondary": ["core", "shoulders"]
+      },
+      "equipment": ["barbell"],
+      "difficulty": "intermediate",
+      "workoutMode": ["gym"],
+      "instructions": [
+        "Hinge forward with slight knee bend",
+        "Grip barbell slightly wider than shoulder-width",
+        "Pull bar to lower chest/upper abdomen",
+        "Lower with control"
+      ],
+      "formTips": [
+        "Maintain neutral spine throughout",
+        "Keep chest up",
+        "Drive elbows back"
+      ],
+      "commonMistakes": [
+        "Rounding lower back",
+        "Starting weight too far from body",
+        "Jerky movements"
+      ],
+      "caloriesBurnedPerMinute": 8,
+      "isBodyweight": false,
+      "poseKeypoints": ["hip", "shoulder", "elbow"],
+      "injuryModifications": [
+        {
+          "injury": "lower_back",
+          "modification": "Use lighter weight or swap to seated row"
+        }
+      ],
+      "alternativeExercises": ["ex_009", "ex_008"],
+      "progressionExercise": "ex_009",
+      "regressionExercise": "ex_009"
+    },
+    {
+      "id": "ex_011",
+      "name": "Tricep Pushdown",
+      "category": "strength",
+      "subcategory": "arms",
+      "muscleGroups": {
+        "primary": ["triceps"],
+        "secondary": ["shoulders"]
+      },
+      "equipment": ["cable_machine", "pushdown_bar"],
+      "difficulty": "beginner",
+      "workoutMode": ["gym"],
+      "instructions": [
+        "Stand facing cable machine",
+        "Grip bar with hands shoulder-width apart",
+        "Elbows at 90 degrees and tucked in",
+        "Push bar down until arms fully extended",
+        "Return to starting position with control"
+      ],
+      "formTips": [
+        "Keep elbows stationary throughout",
+        "Squeeze triceps at the bottom",
+        "Use controlled tempo"
+      ],
+      "commonMistakes": [
+        "Elbows moving away from body",
+        "Using upper body momentum",
+        "Incomplete lockout"
+      ],
+      "caloriesBurnedPerMinute": 4,
+      "isBodyweight": false,
+      "poseKeypoints": ["shoulder", "elbow", "wrist"],
+      "injuryModifications": [
+        {
+          "injury": "elbow",
+          "modification": "Reduce range or switch to bench dips"
+        }
+      ],
+      "alternativeExercises": ["ex_012", "ex_019"],
+      "progressionExercise": "ex_012",
+      "regressionExercise": "ex_019"
+    },
+    {
+      "id": "ex_012",
+      "name": "Skull Crushers",
+      "category": "strength",
+      "subcategory": "arms",
+      "muscleGroups": {
+        "primary": ["triceps", "chest"],
+        "secondary": ["shoulders"]
+      },
+      "equipment": ["dumbbells", "ez_bar", "bench"],
+      "difficulty": "intermediate",
+      "workoutMode": ["gym"],
+      "instructions": [
+        "Lie on bench holding weights above chest",
+        "Arms extended perpendicular to floor",
+        "Lower weights down toward forehead",
+        "Extend arms back to starting position"
+      ],
+      "formTips": [
+        "Keep elbows stationary and tucked",
+        "Controlled descent and ascent",
+        "Full range of motion"
+      ],
+      "commonMistakes": [
+        "Moving elbows outward",
+        "Too much weight",
+        "Partial range of motion"
+      ],
+      "caloriesBurnedPerMinute": 5.5,
+      "isBodyweight": false,
+      "poseKeypoints": ["shoulder", "elbow", "wrist"],
+      "injuryModifications": [
+        {
+          "injury": "elbow",
+          "modification": "Use lighter weight or single arm variation"
+        }
+      ],
+      "alternativeExercises": ["ex_011", "ex_019"],
+      "progressionExercise": "ex_011",
+      "regressionExercise": "ex_011"
+    },
+    {
+      "id": "ex_013",
+      "name": "Leg Extension",
+      "category": "strength",
+      "subcategory": "legs",
+      "muscleGroups": {
+        "primary": ["quadriceps"],
+        "secondary": ["core"]
+      },
+      "equipment": ["leg_extension_machine"],
+      "difficulty": "beginner",
+      "workoutMode": ["gym"],
+      "instructions": [
+        "Sit in machine with back supported",
+        "Place feet under foot pad",
+        "Extend legs until fully straight",
+        "Lower with control to starting position"
+      ],
+      "formTips": [
+        "Controlled movement throughout",
+        "Full range of motion",
+        "Squeeze quads at the top"
+      ],
+      "commonMistakes": [
+        "Swinging weight",
+        "Partial range of motion",
+        "Lower back leaving seat"
+      ],
+      "caloriesBurnedPerMinute": 4.5,
+      "isBodyweight": false,
+      "poseKeypoints": ["hip", "knee", "ankle"],
+      "injuryModifications": [
+        {
+          "injury": "knee",
+          "modification": "Reduce range of motion or weight"
+        }
+      ],
+      "alternativeExercises": ["ex_005", "ex_025"],
+      "progressionExercise": "ex_005",
+      "regressionExercise": "ex_025"
+    },
+    {
+      "id": "ex_014",
+      "name": "Leg Curl",
+      "category": "strength",
+      "subcategory": "legs",
+      "muscleGroups": {
+        "primary": ["hamstrings"],
+        "secondary": ["glutes", "core"]
+      },
+      "equipment": ["leg_curl_machine"],
+      "difficulty": "beginner",
+      "workoutMode": ["gym"],
+      "instructions": [
+        "Lie face down on machine",
+        "Place feet under foot pad",
+        "Curl legs bringing heels toward glutes",
+        "Lower with control to starting position"
+      ],
+      "formTips": [
+        "Keep hips on pad throughout",
+        "Smooth controlled motion",
+        "Squeeze hamstrings at the top"
+      ],
+      "commonMistakes": [
+        "Lifting hips off pad",
+        "Jerky movements",
+        "Incomplete range of motion"
+      ],
+      "caloriesBurnedPerMinute": 4.5,
+      "isBodyweight": false,
+      "poseKeypoints": ["hip", "knee", "ankle"],
+      "injuryModifications": [
+        {
+          "injury": "knee",
+          "modification": "Use lighter weight or reduce range"
+        }
+      ],
+      "alternativeExercises": ["ex_006", "ex_001"],
+      "progressionExercise": "ex_006",
+      "regressionExercise": "ex_028"
+    },
+    {
+      "id": "ex_015",
+      "name": "Calf Raises",
+      "category": "strength",
+      "subcategory": "legs",
+      "muscleGroups": {
+        "primary": ["calves"],
+        "secondary": ["core", "glutes"]
+      },
+      "equipment": ["barbell", "dumbbells", "calf_raise_machine"],
+      "difficulty": "beginner",
+      "workoutMode": ["gym"],
+      "instructions": [
+        "Stand with feet hip-width apart",
+        "Hold weight or use machine",
+        "Rise up onto toes",
+        "Lower back down with control"
+      ],
+      "formTips": [
+        "Full range of motion",
+        "Controlled tempo",
+        "Pause at the top"
+      ],
+      "commonMistakes": [
+        "Leaning forward",
+        "Insufficient range of motion",
+        "Too much weight"
+      ],
+      "caloriesBurnedPerMinute": 3.5,
+      "isBodyweight": false,
+      "poseKeypoints": ["knee", "ankle"],
+      "injuryModifications": [
+        {
+          "injury": "calf",
+          "modification": "Reduce range or weight"
+        }
+      ],
+      "alternativeExercises": ["ex_032"],
+      "progressionExercise": "ex_032",
+      "regressionExercise": "ex_032"
+    },
+    {
+      "id": "ex_016",
+      "name": "Hip Thrust",
+      "category": "strength",
+      "subcategory": "legs",
+      "muscleGroups": {
+        "primary": ["glutes"],
+        "secondary": ["hamstrings", "core", "lower_back"]
+      },
+      "equipment": ["barbell", "bench"],
+      "difficulty": "intermediate",
+      "workoutMode": ["gym"],
+      "instructions": [
+        "Sit on bench with back support",
+        "Place barbell across hips",
+        "Drive through heels pushing hips upward",
+        "Squeeze glutes at top",
+        "Lower hips back down"
+      ],
+      "formTips": [
+        "Full hip extension at the top",
+        "Knees at 90 degrees",
+        "Quad parallel to floor"
+      ],
+      "commonMistakes": [
+        "Incomplete range of motion",
+        "Neck strain from poor positioning",
+        "Not squeezing glutes"
+      ],
+      "caloriesBurnedPerMinute": 7,
+      "isBodyweight": false,
+      "poseKeypoints": ["hip", "knee", "ankle"],
+      "injuryModifications": [
+        {
+          "injury": "lower_back",
+          "modification": "Use lighter weight or reduce range"
+        }
+      ],
+      "alternativeExercises": ["ex_028", "ex_001"],
+      "progressionExercise": "ex_001",
+      "regressionExercise": "ex_028"
+    },
+    {
+      "id": "ex_017",
+      "name": "Cable Flyes",
+      "category": "strength",
+      "subcategory": "chest",
+      "muscleGroups": {
+        "primary": ["chest"],
+        "secondary": ["shoulders", "biceps"]
+      },
+      "equipment": ["cable_machine"],
+      "difficulty": "beginner",
+      "workoutMode": ["gym"],
+      "instructions": [
+        "Stand between cable pulleys",
+        "Cables set to chest height",
+        "Grab handles in front of body",
+        "Pull cables together in fly motion",
+        "Return to starting position"
+      ],
+      "formTips": [
+        "Slight bend in elbows throughout",
+        "Controlled movement",
+        "Squeeze chest at the peak"
+      ],
+      "commonMistakes": [
+        "Elbows too bent",
+        "Jerky movements",
+        "Partial range of motion"
+      ],
+      "caloriesBurnedPerMinute": 5,
+      "isBodyweight": false,
+      "poseKeypoints": ["shoulder", "elbow", "wrist"],
+      "injuryModifications": [
+        {
+          "injury": "shoulder",
+          "modification": "Reduce range or use lighter weight"
+        }
+      ],
+      "alternativeExercises": ["ex_002", "ex_003"],
+      "progressionExercise": "ex_002",
+      "regressionExercise": "ex_002"
+    },
+    {
+      "id": "ex_018",
+      "name": "Cable Row",
+      "category": "strength",
+      "subcategory": "back",
+      "muscleGroups": {
+        "primary": ["back", "biceps"],
+        "secondary": ["shoulders", "core"]
+      },
+      "equipment": ["cable_machine", "rope_handle"],
+      "difficulty": "beginner",
+      "workoutMode": ["gym"],
+      "instructions": [
+        "Sit at cable machine",
+        "Grab rope handle with both hands",
+        "Pull rope toward chest",
+        "Extend arms returning to start"
+      ],
+      "formTips": [
+        "Keep torso upright",
+        "Drive elbows back",
+        "Squeeze back muscles"
+      ],
+      "commonMistakes": [
+        "Leaning back",
+        "Partial range of motion",
+        "Jerky movements"
+      ],
+      "caloriesBurnedPerMinute": 5,
+      "isBodyweight": false,
+      "poseKeypoints": ["shoulder", "elbow", "wrist"],
+      "injuryModifications": [
+        {
+          "injury": "shoulder",
+          "modification": "Use single hand or lighter weight"
+        }
+      ],
+      "alternativeExercises": ["ex_009", "ex_010"],
+      "progressionExercise": "ex_010",
+      "regressionExercise": "ex_009"
+    },
+    {
+      "id": "ex_019",
+      "name": "Face Pulls",
+      "category": "strength",
+      "subcategory": "shoulders",
+      "muscleGroups": {
+        "primary": ["rear_deltoids", "upper_back"],
+        "secondary": ["biceps", "core"]
+      },
+      "equipment": ["cable_machine", "rope_handle"],
+      "difficulty": "beginner",
+      "workoutMode": ["gym"],
+      "instructions": [
+        "Stand facing cable machine",
+        "Rope set at face height",
+        "Pull rope toward face",
+        "Separate rope at peak contraction",
+        "Return to starting position"
+      ],
+      "formTips": [
+        "Elbows high throughout",
+        "Squeeze shoulder blades",
+        "Controlled movement"
+      ],
+      "commonMistakes": [
+        "Using too much weight",
+        "Elbows dropping",
+        "Incomplete range of motion"
+      ],
+      "caloriesBurnedPerMinute": 4,
+      "isBodyweight": false,
+      "poseKeypoints": ["shoulder", "elbow", "wrist"],
+      "injuryModifications": [
+        {
+          "injury": "shoulder",
+          "modification": "Reduce weight or range of motion"
+        }
+      ],
+      "alternativeExercises": ["ex_007", "ex_012"],
+      "progressionExercise": "ex_007",
+      "regressionExercise": "ex_007"
+    },
+    {
+      "id": "ex_020",
+      "name": "Bicep Curl",
+      "category": "strength",
+      "subcategory": "arms",
+      "muscleGroups": {
+        "primary": ["biceps"],
+        "secondary": ["shoulders", "forearms"]
+      },
+      "equipment": ["dumbbells", "barbell"],
+      "difficulty": "beginner",
+      "workoutMode": ["gym"],
+      "instructions": [
+        "Stand upright with feet hip-width apart",
+        "Arms at sides holding weight",
+        "Curl weight toward shoulders",
+        "Lower with control to starting position"
+      ],
+      "formTips": [
+        "Keep elbows stationary",
+        "Full range of motion",
+        "Controlled tempo"
+      ],
+      "commonMistakes": [
+        "Swinging weight",
+        "Elbows moving forward",
+        "Partial range of motion"
+      ],
+      "caloriesBurnedPerMinute": 3.5,
+      "isBodyweight": false,
+      "poseKeypoints": ["shoulder", "elbow", "wrist"],
+      "injuryModifications": [
+        {
+          "injury": "elbow",
+          "modification": "Use lighter weight or hammer grip"
+        }
+      ],
+      "alternativeExercises": ["ex_021", "ex_027"],
+      "progressionExercise": "ex_021",
+      "regressionExercise": "ex_027"
+    },
+    {
+      "id": "ex_021",
+      "name": "Hammer Curl",
+      "category": "strength",
+      "subcategory": "arms",
+      "muscleGroups": {
+        "primary": ["biceps", "brachialis"],
+        "secondary": ["forearms", "shoulders"]
+      },
+      "equipment": ["dumbbells"],
+      "difficulty": "beginner",
+      "workoutMode": ["gym"],
+      "instructions": [
+        "Stand with feet hip-width apart",
+        "Hold dumbbells at sides with neutral grip",
+        "Curl dumbbells toward shoulders",
+        "Lower with control to starting position"
+      ],
+      "formTips": [
+        "Neutral grip throughout",
+        "Elbows at sides",
+        "Squeeze biceps at top"
+      ],
+      "commonMistakes": [
+        "Twisting wrist",
+        "Swinging dumbbells",
+        "Elbows drifting"
+      ],
+      "caloriesBurnedPerMinute": 3.5,
+      "isBodyweight": false,
+      "poseKeypoints": ["shoulder", "elbow", "wrist"],
+      "injuryModifications": [
+        {
+          "injury": "elbow",
+          "modification": "Reduce weight or range"
+        }
+      ],
+      "alternativeExercises": ["ex_020", "ex_027"],
+      "progressionExercise": "ex_020",
+      "regressionExercise": "ex_020"
+    },
+    {
+      "id": "ex_022",
+      "name": "Pull Ups",
+      "category": "strength",
+      "subcategory": "back",
+      "muscleGroups": {
+        "primary": ["latissimus_dorsi", "biceps"],
+        "secondary": ["shoulders", "core"]
+      },
+      "equipment": ["pull_up_bar"],
+      "difficulty": "intermediate",
+      "workoutMode": ["gym", "home"],
+      "instructions": [
+        "Grip bar with hands shoulder-width apart",
+        "Arms fully extended",
+        "Pull body up until chin over bar",
+        "Lower with control to starting position"
+      ],
+      "formTips": [
+        "Chest to bar",
+        "Controlled descent",
+        "Full range of motion"
+      ],
+      "commonMistakes": [
+        "Partial range of motion",
+        "Elbows not fully extended",
+        "Jerky movements"
+      ],
+      "caloriesBurnedPerMinute": 8.5,
+      "isBodyweight": true,
+      "poseKeypoints": ["shoulder", "elbow", "wrist"],
+      "injuryModifications": [
+        {
+          "injury": "shoulder",
+          "modification": "Use assistance band or machine"
+        }
+      ],
+      "alternativeExercises": ["ex_008", "ex_028"],
+      "progressionExercise": "ex_008",
+      "regressionExercise": "ex_036"
+    },
+    {
+      "id": "ex_023",
+      "name": "Dips",
+      "category": "strength",
+      "subcategory": "chest",
+      "muscleGroups": {
+        "primary": ["chest", "triceps"],
+        "secondary": ["shoulders", "core"]
+      },
+      "equipment": ["dip_bars", "bench"],
+      "difficulty": "intermediate",
+      "workoutMode": ["gym", "home"],
+      "instructions": [
+        "Hold bars with arms extended",
+        "Lower body by bending elbows",
+        "Lower until shoulders below elbows",
+        "Press back up to starting position"
+      ],
+      "formTips": [
+        "Full range of motion",
+        "Controlled tempo",
+        "Slight forward lean for chest"
+      ],
+      "commonMistakes": [
+        "Partial range of motion",
+        "Quick jerky movements",
+        "Elbows flaring too wide"
+      ],
+      "caloriesBurnedPerMinute": 7.5,
+      "isBodyweight": true,
+      "poseKeypoints": ["shoulder", "elbow", "wrist"],
+      "injuryModifications": [
+        {
+          "injury": "shoulder",
+          "modification": "Use assistance band or knee support"
+        }
+      ],
+      "alternativeExercises": ["ex_002", "ex_024"],
+      "progressionExercise": "ex_002",
+      "regressionExercise": "ex_024"
+    },
+    {
+      "id": "ex_024",
+      "name": "Push Ups",
+      "category": "strength",
+      "subcategory": "chest",
+      "muscleGroups": {
+        "primary": ["chest", "triceps"],
+        "secondary": ["shoulders", "core"]
+      },
+      "equipment": ["mat"],
+      "difficulty": "beginner",
+      "workoutMode": ["gym", "home"],
+      "instructions": [
+        "Start in plank position",
+        "Hands shoulder-width apart",
+        "Lower body until chest near floor",
+        "Push body back up to start"
+      ],
+      "formTips": [
+        "Keep body straight throughout",
+        "Full range of motion",
+        "Elbows at 45 degrees"
+      ],
+      "commonMistakes": [
+        "Hips sagging",
+        "Partial range of motion",
+        "Elbows flaring too wide"
+      ],
+      "caloriesBurnedPerMinute": 5.5,
+      "isBodyweight": true,
+      "poseKeypoints": ["shoulder", "elbow", "wrist"],
+      "injuryModifications": [
+        {
+          "injury": "shoulder",
+          "modification": "Modify on knees or against wall"
+        }
+      ],
+      "alternativeExercises": ["ex_002", "ex_023"],
+      "progressionExercise": "ex_023",
+      "regressionExercise": "ex_050"
+    },
+    {
+      "id": "ex_025",
+      "name": "Bodyweight Squat",
+      "category": "strength",
+      "subcategory": "legs",
+      "muscleGroups": {
+        "primary": ["quadriceps", "glutes"],
+        "secondary": ["hamstrings", "core"]
+      },
+      "equipment": [],
+      "difficulty": "beginner",
+      "workoutMode": ["gym", "home"],
+      "instructions": [
+        "Stand with feet shoulder-width apart",
+        "Lower body by bending at knees and hips",
+        "Lower until thighs parallel to ground",
+        "Stand back up to starting position"
+      ],
+      "formTips": [
+        "Chest up throughout",
+        "Knees tracking over toes",
+        "Full range of motion"
+      ],
+      "commonMistakes": [
+        "Knees caving inward",
+        "Heels lifting",
+        "Incomplete depth"
+      ],
+      "caloriesBurnedPerMinute": 6,
+      "isBodyweight": true,
+      "poseKeypoints": ["hip", "knee", "ankle"],
+      "injuryModifications": [
+        {
+          "injury": "knee",
+          "modification": "Reduce depth or use chair support"
+        }
+      ],
+      "alternativeExercises": ["ex_001", "ex_005"],
+      "progressionExercise": "ex_001",
+      "regressionExercise": "ex_032"
+    },
+    {
+      "id": "ex_026",
+      "name": "Lunges",
+      "category": "strength",
+      "subcategory": "legs",
+      "muscleGroups": {
+        "primary": ["quadriceps", "glutes"],
+        "secondary": ["hamstrings", "core", "balance"]
+      },
+      "equipment": [],
+      "difficulty": "intermediate",
+      "workoutMode": ["gym", "home"],
+      "instructions": [
+        "Stand upright with feet together",
+        "Step forward with one leg",
+        "Lower hips until both knees at 90 degrees",
+        "Push back to starting position"
+      ],
+      "formTips": [
+        "Large step forward",
+        "Front knee over ankle",
+        "Upright torso"
+      ],
+      "commonMistakes": [
+        "Front knee past toes",
+        "Back knee hitting ground hard",
+        "Leaning forward"
+      ],
+      "caloriesBurnedPerMinute": 6.5,
+      "isBodyweight": true,
+      "poseKeypoints": ["hip", "knee", "ankle"],
+      "injuryModifications": [
+        {
+          "injury": "knee",
+          "modification": "Reduce range or use shorter steps"
+        }
+      ],
+      "alternativeExercises": ["ex_025", "ex_001"],
+      "progressionExercise": "ex_001",
+      "regressionExercise": "ex_025"
+    },
+    {
+      "id": "ex_027",
+      "name": "Bulgarian Split Squat",
+      "category": "strength",
+      "subcategory": "legs",
+      "muscleGroups": {
+        "primary": ["quadriceps", "glutes"],
+        "secondary": ["hamstrings", "core", "balance"]
+      },
+      "equipment": ["bench"],
+      "difficulty": "intermediate",
+      "workoutMode": ["gym", "home"],
+      "instructions": [
+        "Stand facing away from bench",
+        "Place rear foot on bench behind you",
+        "Front leg extended forward",
+        "Lower front leg until thigh parallel",
+        "Push back up to starting position"
+      ],
+      "formTips": [
+        "Front knee over ankle",
+        "Upright torso",
+        "Controlled motion"
+      ],
+      "commonMistakes": [
+        "Front knee past toes",
+        "Leaning too far forward",
+        "Unstable rear foot position"
+      ],
+      "caloriesBurnedPerMinute": 7,
+      "isBodyweight": true,
+      "poseKeypoints": ["hip", "knee", "ankle"],
+      "injuryModifications": [
+        {
+          "injury": "knee",
+          "modification": "Reduce depth or bench height"
+        }
+      ],
+      "alternativeExercises": ["ex_026", "ex_001"],
+      "progressionExercise": "ex_001",
+      "regressionExercise": "ex_026"
+    },
+    {
+      "id": "ex_028",
+      "name": "Glute Bridges",
+      "category": "strength",
+      "subcategory": "legs",
+      "muscleGroups": {
+        "primary": ["glutes"],
+        "secondary": ["hamstrings", "core", "lower_back"]
+      },
+      "equipment": [],
+      "difficulty": "beginner",
+      "workoutMode": ["gym", "home"],
+      "instructions": [
+        "Lie on back with knees bent",
+        "Feet flat on floor hip-width apart",
+        "Push through heels lifting hips up",
+        "Squeeze glutes at top",
+        "Lower hips back down"
+      ],
+      "formTips": [
+        "Full hip extension at top",
+        "Squeeze glutes",
+        "Controlled tempo"
+      ],
+      "commonMistakes": [
+        "Incomplete range of motion",
+        "Using back instead of glutes",
+        "Too fast tempo"
+      ],
+      "caloriesBurnedPerMinute": 4.5,
+      "isBodyweight": true,
+      "poseKeypoints": ["hip", "knee", "ankle"],
+      "injuryModifications": [
+        {
+          "injury": "lower_back",
+          "modification": "Reduce range or use lighter weight"
+        }
+      ],
+      "alternativeExercises": ["ex_016", "ex_032"],
+      "progressionExercise": "ex_016",
+      "regressionExercise": "ex_032"
+    },
+    {
+      "id": "ex_029",
+      "name": "Plank",
+      "category": "core",
+      "subcategory": "core",
+      "muscleGroups": {
+        "primary": ["core", "abs"],
+        "secondary": ["shoulders", "chest"]
+      },
+      "equipment": ["mat"],
+      "difficulty": "beginner",
+      "workoutMode": ["gym", "home"],
+      "instructions": [
+        "Start in forearm plank position",
+        "Elbows under shoulders",
+        "Body in straight line",
+        "Hold position without sagging hips"
+      ],
+      "formTips": [
+        "Neutral spine throughout",
+        "Engage core",
+        "Steady breathing"
+      ],
+      "commonMistakes": [
+        "Hips sagging",
+        "Hips too high",
+        "Head dropping"
+      ],
+      "caloriesBurnedPerMinute": 4,
+      "isBodyweight": true,
+      "poseKeypoints": ["shoulder", "hip", "ankle"],
+      "injuryModifications": [
+        {
+          "injury": "shoulder",
+          "modification": "Reduce duration or plank on knees"
+        }
+      ],
+      "alternativeExercises": ["ex_030", "ex_035"],
+      "progressionExercise": "ex_035",
+      "regressionExercise": "ex_030"
+    },
+    {
+      "id": "ex_030",
+      "name": "Side Plank",
+      "category": "core",
+      "subcategory": "core",
+      "muscleGroups": {
+        "primary": ["obliques", "core"],
+        "secondary": ["shoulders", "glutes"]
+      },
+      "equipment": ["mat"],
+      "difficulty": "intermediate",
+      "workoutMode": ["gym", "home"],
+      "instructions": [
+        "Lie on side with forearm on ground",
+        "Elbow under shoulder",
+        "Lift hips off ground",
+        "Body in straight line",
+        "Hold position"
+      ],
+      "formTips": [
+        "Hips lifted high",
+        "Shoulders stacked",
+        "Engage core"
+      ],
+      "commonMistakes": [
+        "Hips dropping",
+        "Shoulders collapsing",
+        "Incomplete range"
+      ],
+      "caloriesBurnedPerMinute": 4.5,
+      "isBodyweight": true,
+      "poseKeypoints": ["shoulder", "hip", "ankle"],
+      "injuryModifications": [
+        {
+          "injury": "shoulder",
+          "modification": "Plank on knees or reduce duration"
+        }
+      ],
+      "alternativeExercises": ["ex_029", "ex_035"],
+      "progressionExercise": "ex_029",
+      "regressionExercise": "ex_029"
+    },
+    {
+      "id": "ex_031",
+      "name": "Mountain Climbers",
+      "category": "cardio",
+      "subcategory": "cardio",
+      "muscleGroups": {
+        "primary": ["core", "chest", "shoulders"],
+        "secondary": ["legs", "cardio"]
+      },
+      "equipment": ["mat"],
+      "difficulty": "intermediate",
+      "workoutMode": ["gym", "home"],
+      "instructions": [
+        "Start in plank position",
+        "Bring knee toward chest quickly",
+        "Return leg to plank position",
+        "Alternate legs in running motion",
+        "Keep hips level throughout"
+      ],
+      "formTips": [
+        "Fast controlled movements",
+        "Hips level throughout",
+        "Core engaged"
+      ],
+      "commonMistakes": [
+        "Hips rising too high",
+        "Jerky movements",
+        "Incomplete range of motion"
+      ],
+      "caloriesBurnedPerMinute": 8,
+      "isBodyweight": true,
+      "poseKeypoints": ["shoulder", "hip", "knee"],
+      "injuryModifications": [
+        {
+          "injury": "wrist",
+          "modification": "Slower tempo or incline variation"
+        }
+      ],
+      "alternativeExercises": ["ex_038", "ex_039"],
+      "progressionExercise": "ex_038",
+      "regressionExercise": "ex_029"
+    },
+    {
+      "id": "ex_032",
+      "name": "Donkey Kicks",
+      "category": "strength",
+      "subcategory": "legs",
+      "muscleGroups": {
+        "primary": ["glutes"],
+        "secondary": ["hamstrings", "core"]
+      },
+      "equipment": ["mat"],
+      "difficulty": "beginner",
+      "workoutMode": ["gym", "home"],
+      "instructions": [
+        "Start on hands and knees",
+        "Keep knee bent at 90 degrees",
+        "Drive leg up and back",
+        "Lower knee without touching ground",
+        "Repeat on same leg"
+      ],
+      "formTips": [
+        "Controlled movements",
+        "Squeeze glutes at top",
+        "Keep hips level"
+      ],
+      "commonMistakes": [
+        "Jerky movements",
+        "Lower back arching",
+        "Incomplete range of motion"
+      ],
+      "caloriesBurnedPerMinute": 4,
+      "isBodyweight": true,
+      "poseKeypoints": ["hip", "knee", "ankle"],
+      "injuryModifications": [
+        {
+          "injury": "knee",
+          "modification": "Reduce range of motion"
+        }
+      ],
+      "alternativeExercises": ["ex_028", "ex_016"],
+      "progressionExercise": "ex_028",
+      "regressionExercise": "ex_028"
+    },
+    {
+      "id": "ex_033",
+      "name": "Step Ups",
+      "category": "strength",
+      "subcategory": "legs",
+      "muscleGroups": {
+        "primary": ["quadriceps", "glutes"],
+        "secondary": ["hamstrings", "core"]
+      },
+      "equipment": ["step_platform", "bench"],
+      "difficulty": "intermediate",
+      "workoutMode": ["gym", "home"],
+      "instructions": [
+        "Stand facing step or bench",
+        "Step up with one leg",
+        "Bring other leg up fully",
+        "Step down one leg at a time",
+        "Alternate lead leg"
+      ],
+      "formTips": [
+        "Full hip and knee extension",
+        "Controlled descent",
+        "Upright posture"
+      ],
+      "commonMistakes": [
+        "Leaning forward",
+        "Quick jerky movements",
+        "Incomplete range of motion"
+      ],
+      "caloriesBurnedPerMinute": 6.5,
+      "isBodyweight": true,
+      "poseKeypoints": ["hip", "knee", "ankle"],
+      "injuryModifications": [
+        {
+          "injury": "knee",
+          "modification": "Use lower step or reduce reps"
+        }
+      ],
+      "alternativeExercises": ["ex_026", "ex_001"],
+      "progressionExercise": "ex_001",
+      "regressionExercise": "ex_026"
+    },
+    {
+      "id": "ex_034",
+      "name": "Inverted Rows",
+      "category": "strength",
+      "subcategory": "back",
+      "muscleGroups": {
+        "primary": ["back", "biceps"],
+        "secondary": ["shoulders", "core"]
+      },
+      "equipment": ["pull_up_bar"],
+      "difficulty": "intermediate",
+      "workoutMode": ["gym", "home"],
+      "instructions": [
+        "Hang under bar with body straight",
+        "Grip slightly wider than shoulder-width",
+        "Pull chest toward bar",
+        "Lower body back to start"
+      ],
+      "formTips": [
+        "Body straight throughout",
+        "Full range of motion",
+        "Controlled tempo"
+      ],
+      "commonMistakes": [
+        "Hips sagging",
+        "Partial range of motion",
+        "Elbows flaring"
+      ],
+      "caloriesBurnedPerMinute": 6.5,
+      "isBodyweight": true,
+      "poseKeypoints": ["shoulder", "elbow", "wrist"],
+      "injuryModifications": [
+        {
+          "injury": "shoulder",
+          "modification": "Use higher bar for easier variation"
+        }
+      ],
+      "alternativeExercises": ["ex_022", "ex_008"],
+      "progressionExercise": "ex_022",
+      "regressionExercise": "ex_008"
+    },
+    {
+      "id": "ex_035",
+      "name": "Burpees",
+      "category": "cardio",
+      "subcategory": "cardio",
+      "muscleGroups": {
+        "primary": ["core", "chest", "legs"],
+        "secondary": ["arms", "cardio"]
+      },
+      "equipment": ["mat"],
+      "difficulty": "intermediate",
+      "workoutMode": ["gym", "home"],
+      "instructions": [
+        "Stand with feet shoulder-width apart",
+        "Squat down placing hands on ground",
+        "Jump feet back to plank position",
+        "Perform push up",
+        "Jump feet back toward hands",
+        "Jump up explosively"
+      ],
+      "formTips": [
+        "Explosive movements",
+        "Full range of motion",
+        "Controlled landing"
+      ],
+      "commonMistakes": [
+        "Partial range of motion",
+        "Poor form on push up",
+        "Landing hard from jump"
+      ],
+      "caloriesBurnedPerMinute": 9,
+      "isBodyweight": true,
+      "poseKeypoints": ["shoulder", "hip", "knee"],
+      "injuryModifications": [
+        {
+          "injury": "knee",
+          "modification": "Step feet instead of jumping"
+        }
+      ],
+      "alternativeExercises": ["ex_031", "ex_038"],
+      "progressionExercise": "ex_031",
+      "regressionExercise": "ex_024"
+    },
+    {
+      "id": "ex_036",
+      "name": "Diamond Push Ups",
+      "category": "strength",
+      "subcategory": "arms",
+      "muscleGroups": {
+        "primary": ["triceps"],
+        "secondary": ["chest", "shoulders"]
+      },
+      "equipment": ["mat"],
+      "difficulty": "intermediate",
+      "workoutMode": ["gym", "home"],
+      "instructions": [
+        "Start in plank position",
+        "Form diamond with hands touching",
+        "Lower chest toward hands",
+        "Push back up to start"
+      ],
+      "formTips": [
+        "Elbows close to body",
+        "Full range of motion",
+        "Straight body line"
+      ],
+      "commonMistakes": [
+        "Hips sagging",
+        "Elbows flaring",
+        "Partial range of motion"
+      ],
+      "caloriesBurnedPerMinute": 6,
+      "isBodyweight": true,
+      "poseKeypoints": ["shoulder", "elbow", "wrist"],
+      "injuryModifications": [
+        {
+          "injury": "wrist",
+          "modification": "Perform on knees or incline"
+        }
+      ],
+      "alternativeExercises": ["ex_024", "ex_011"],
+      "progressionExercise": "ex_024",
+      "regressionExercise": "ex_050"
+    },
+    {
+      "id": "ex_037",
+      "name": "Pike Push Ups",
+      "category": "strength",
+      "subcategory": "shoulders",
+      "muscleGroups": {
+        "primary": ["shoulders", "triceps"],
+        "secondary": ["chest", "core"]
+      },
+      "equipment": ["mat"],
+      "difficulty": "intermediate",
+      "workoutMode": ["gym", "home"],
+      "instructions": [
+        "Start in downward dog position",
+        "Lower head toward ground between hands",
+        "Push back to starting position"
+      ],
+      "formTips": [
+        "Hips high throughout",
+        "Full range of motion",
+        "Controlled movements"
+      ],
+      "commonMistakes": [
+        "Hips dropping",
+        "Incomplete range of motion",
+        "Head placement off"
+      ],
+      "caloriesBurnedPerMinute": 5.5,
+      "isBodyweight": true,
+      "poseKeypoints": ["shoulder", "hip", "ankle"],
+      "injuryModifications": [
+        {
+          "injury": "shoulder",
+          "modification": "Reduce range or perform on knees"
+        }
+      ],
+      "alternativeExercises": ["ex_024", "ex_004"],
+      "progressionExercise": "ex_024",
+      "regressionExercise": "ex_024"
+    },
+    {
+      "id": "ex_038",
+      "name": "Jumping Jacks",
+      "category": "cardio",
+      "subcategory": "cardio",
+      "muscleGroups": {
+        "primary": ["legs", "cardio"],
+        "secondary": ["shoulders", "core"]
+      },
+      "equipment": [],
+      "difficulty": "beginner",
+      "workoutMode": ["gym", "home"],
+      "instructions": [
+        "Stand with feet together arms at sides",
+        "Jump while spreading feet and raising arms",
+        "Return to starting position",
+        "Repeat rhythmically"
+      ],
+      "formTips": [
+        "Rhythmic controlled movements",
+        "Full arm and leg extension",
+        "Soft landing"
+      ],
+      "commonMistakes": [
+        "Jerky movements",
+        "Minimal arm/leg movement",
+        "Hard landing from jumps"
+      ],
+      "caloriesBurnedPerMinute": 7,
+      "isBodyweight": true,
+      "poseKeypoints": ["hip", "knee", "ankle"],
+      "injuryModifications": [
+        {
+          "injury": "knee",
+          "modification": "Step instead of jump"
+        }
+      ],
+      "alternativeExercises": ["ex_031", "ex_039"],
+      "progressionExercise": "ex_031",
+      "regressionExercise": "ex_040"
+    },
+    {
+      "id": "ex_039",
+      "name": "High Knees",
+      "category": "cardio",
+      "subcategory": "cardio",
+      "muscleGroups": {
+        "primary": ["core", "legs", "cardio"],
+        "secondary": ["hip_flexors", "balance"]
+      },
+      "equipment": [],
+      "difficulty": "beginner",
+      "workoutMode": ["gym", "home"],
+      "instructions": [
+        "Stand upright",
+        "Run in place bringing knees up to hip height",
+        "Maintain fast pace throughout",
+        "Pump arms naturally"
+      ],
+      "formTips": [
+        "High knee drive",
+        "Maintain upright posture",
+        "Fast consistent pace"
+      ],
+      "commonMistakes": [
+        "Knees not high enough",
+        "Leaning forward",
+        "Slowing down too quickly"
+      ],
+      "caloriesBurnedPerMinute": 7.5,
+      "isBodyweight": true,
+      "poseKeypoints": ["hip", "knee", "ankle"],
+      "injuryModifications": [
+        {
+          "injury": "knee",
+          "modification": "Lower knee height or reduce duration"
+        }
+      ],
+      "alternativeExercises": ["ex_038", "ex_031"],
+      "progressionExercise": "ex_031",
+      "regressionExercise": "ex_040"
+    },
+    {
+      "id": "ex_040",
+      "name": "Standing Marching",
+      "category": "cardio",
+      "subcategory": "cardio",
+      "muscleGroups": {
+        "primary": ["legs", "core"],
+        "secondary": ["hip_flexors", "balance"]
+      },
+      "equipment": [],
+      "difficulty": "beginner",
+      "workoutMode": ["gym", "home"],
+      "instructions": [
+        "Stand upright",
+        "March in place lifting knees moderately",
+        "Swing arms naturally",
+        "Maintain steady pace"
+      ],
+      "formTips": [
+        "Controlled knee drive",
+        "Upright posture",
+        "Natural arm swing"
+      ],
+      "commonMistakes": [
+        "Too little knee drive",
+        "Jerky movements",
+        "Minimal arm swing"
+      ],
+      "caloriesBurnedPerMinute": 4,
+      "isBodyweight": true,
+      "poseKeypoints": ["hip", "knee", "ankle"],
+      "injuryModifications": [],
+      "alternativeExercises": ["ex_039", "ex_041"],
+      "progressionExercise": "ex_039",
+      "regressionExercise": "ex_041"
+    },
+    {
+      "id": "ex_041",
+      "name": "Tricep Dips on Chair",
+      "category": "strength",
+      "subcategory": "arms",
+      "muscleGroups": {
+        "primary": ["triceps"],
+        "secondary": ["chest", "shoulders"]
+      },
+      "equipment": ["chair", "bench"],
+      "difficulty": "beginner",
+      "workoutMode": ["home"],
+      "instructions": [
+        "Place hands on chair behind you",
+        "Lower body by bending elbows",
+        "Lower until arms at 90 degrees",
+        "Push back up to start"
+      ],
+      "formTips": [
+        "Elbows close to body",
+        "Full range of motion",
+        "Controlled tempo"
+      ],
+      "commonMistakes": [
+        "Elbows flaring out",
+        "Too fast tempo",
+        "Incomplete range"
+      ],
+      "caloriesBurnedPerMinute": 4.5,
+      "isBodyweight": true,
+      "poseKeypoints": ["shoulder", "elbow", "wrist"],
+      "injuryModifications": [
+        {
+          "injury": "shoulder",
+          "modification": "Reduce range or use feet on ground"
+        }
+      ],
+      "alternativeExercises": ["ex_023", "ex_011"],
+      "progressionExercise": "ex_023",
+      "regressionExercise": "ex_024"
+    },
+    {
+      "id": "ex_042",
+      "name": "Superman Hold",
+      "category": "core",
+      "subcategory": "core",
+      "muscleGroups": {
+        "primary": ["lower_back", "glutes"],
+        "secondary": ["hamstrings", "core"]
+      },
+      "equipment": ["mat"],
+      "difficulty": "beginner",
+      "workoutMode": ["gym", "home"],
+      "instructions": [
+        "Lie face down on ground",
+        "Arms extended above head",
+        "Lift arms and legs off ground simultaneously",
+        "Squeeze glutes and back",
+        "Hold position"
+      ],
+      "formTips": [
+        "Full upper and lower body lift",
+        "Squeeze glutes",
+        "Keep neck neutral"
+      ],
+      "commonMistakes": [
+        "Partial lift",
+        "Neck strain",
+        "Not squeezing glutes"
+      ],
+      "caloriesBurnedPerMinute": 3.5,
+      "isBodyweight": true,
+      "poseKeypoints": ["hip", "knee", "ankle"],
+      "injuryModifications": [
+        {
+          "injury": "lower_back",
+          "modification": "Reduce range or lift arms only"
+        }
+      ],
+      "alternativeExercises": ["ex_028", "ex_029"],
+      "progressionExercise": "ex_029",
+      "regressionExercise": "ex_032"
+    },
+    {
+      "id": "ex_043",
+      "name": "Sun Salutation",
+      "category": "yoga",
+      "subcategory": "yoga",
+      "muscleGroups": {
+        "primary": ["full_body"],
+        "secondary": ["flexibility", "balance"]
+      },
+      "equipment": ["yoga_mat"],
+      "difficulty": "beginner",
+      "workoutMode": ["home", "gym"],
+      "instructions": [
+        "Stand at top of mat in mountain pose",
+        "Inhale arms up",
+        "Exhale fold forward",
+        "Inhale lift halfway",
+        "Exhale plant hands jump or step back",
+        "Lower to floor",
+        "Upward dog position",
+        "Downward dog",
+        "Step forward to fold",
+        "Inhale rise up",
+        "Exhale return to start"
+      ],
+      "formTips": [
+        "Synchronized breathing",
+        "Smooth flowing movements",
+        "Awareness of transitions"
+      ],
+      "commonMistakes": [
+        "Jerky transitions",
+        "Holding breath",
+        "Forcing range"
+      ],
+      "caloriesBurnedPerMinute": 5.5,
+      "isBodyweight": true,
+      "poseKeypoints": ["shoulder", "hip", "ankle"],
+      "injuryModifications": [
+        {
+          "injury": "lower_back",
+          "modification": "Keep knees bent throughout sequence"
+        }
+      ],
+      "alternativeExercises": ["ex_044", "ex_045"],
+      "progressionExercise": "ex_044",
+      "regressionExercise": "ex_043"
+    },
+    {
+      "id": "ex_044",
+      "name": "Warrior 1 Pose",
+      "category": "yoga",
+      "subcategory": "yoga",
+      "muscleGroups": {
+        "primary": ["legs", "core", "shoulders"],
+        "secondary": ["hip_flexors", "balance"]
+      },
+      "equipment": ["yoga_mat"],
+      "difficulty": "intermediate",
+      "workoutMode": ["home", "gym"],
+      "instructions": [
+        "Step right foot forward",
+        "Turn back foot 45 degrees",
+        "Lower into forward lunge",
+        "Raise arms overhead",
+        "Square hips forward",
+        "Hold position"
+      ],
+      "formTips": [
+        "Front knee over ankle",
+        "Hips squared forward",
+        "Arms alongside ears",
+        "Steady breath"
+      ],
+      "commonMistakes": [
+        "Front knee past toes",
+        "Hips uneven",
+        "Chest collapsed"
+      ],
+      "caloriesBurnedPerMinute": 4.5,
+      "isBodyweight": true,
+      "poseKeypoints": ["hip", "knee", "ankle"],
+      "injuryModifications": [
+        {
+          "injury": "knee",
+          "modification": "Reduce depth or use shorter distance"
+        }
+      ],
+      "alternativeExercises": ["ex_045", "ex_046"],
+      "progressionExercise": "ex_045",
+      "regressionExercise": "ex_043"
+    },
+    {
+      "id": "ex_045",
+      "name": "Warrior 2 Pose",
+      "category": "yoga",
+      "subcategory": "yoga",
+      "muscleGroups": {
+        "primary": ["legs", "core"],
+        "secondary": ["shoulders", "arms"]
+      },
+      "equipment": ["yoga_mat"],
+      "difficulty": "intermediate",
+      "workoutMode": ["home", "gym"],
+      "instructions": [
+        "Step right foot forward wide",
+        "Turn hips open to side",
+        "Lower into side lunge",
+        "Raise arms to shoulder height",
+        "Gaze forward",
+        "Hold position"
+      ],
+      "formTips": [
+        "Front knee over ankle",
+        "Hips open to side",
+        "Shoulders relaxed",
+        "Strong grounding feet"
+      ],
+      "commonMistakes": [
+        "Front knee past toes",
+        "Upper body leaning",
+        "Hips closing in"
+      ],
+      "caloriesBurnedPerMinute": 4.5,
+      "isBodyweight": true,
+      "poseKeypoints": ["hip", "knee", "ankle"],
+      "injuryModifications": [
+        {
+          "injury": "knee",
+          "modification": "Reduce depth of lunge"
+        }
+      ],
+      "alternativeExercises": ["ex_044", "ex_046"],
+      "progressionExercise": "ex_046",
+      "regressionExercise": "ex_044"
+    },
+    {
+      "id": "ex_046",
+      "name": "Downward Dog",
+      "category": "yoga",
+      "subcategory": "yoga",
+      "muscleGroups": {
+        "primary": ["shoulders", "hamstrings", "calves"],
+        "secondary": ["core", "arms"]
+      },
+      "equipment": ["yoga_mat"],
+      "difficulty": "beginner",
+      "workoutMode": ["home", "gym"],
+      "instructions": [
+        "Start on hands and knees",
+        "Hands shoulder-width apart",
+        "Feet hip-width apart",
+        "Lift hips high creating inverted V",
+        "Press chest toward thighs",
+        "Hold position"
+      ],
+      "formTips": [
+        "Even hand placement",
+        "Shoulders relaxed",
+        "Heels reaching toward floor",
+        "Head in neutral"
+      ],
+      "commonMistakes": [
+        "Shoulders too far forward",
+        "Hips too low",
+        "Tension in neck"
+      ],
+      "caloriesBurnedPerMinute": 3.5,
+      "isBodyweight": true,
+      "poseKeypoints": ["shoulder", "hip", "ankle"],
+      "injuryModifications": [
+        {
+          "injury": "shoulder",
+          "modification": "Bend knees more or reduce duration"
+        }
+      ],
+      "alternativeExercises": ["ex_047", "ex_043"],
+      "progressionExercise": "ex_043",
+      "regressionExercise": "ex_043"
+    },
+    {
+      "id": "ex_047",
+      "name": "Child's Pose",
+      "category": "yoga",
+      "subcategory": "yoga",
+      "muscleGroups": {
+        "primary": ["back", "core"],
+        "secondary": ["shoulders", "hips"]
+      },
+      "equipment": ["yoga_mat"],
+      "difficulty": "beginner",
+      "workoutMode": ["home", "gym"],
+      "instructions": [
+        "Start on hands and knees",
+        "Bring hips back to heels",
+        "Fold forward lowering forehead",
+        "Rest arms alongside body or extended",
+        "Hold position"
+      ],
+      "formTips": [
+        "Deep gentle stretch",
+        "Relaxed shoulders",
+        "Steady breathing"
+      ],
+      "commonMistakes": [
+        "Forcing range",
+        "Tense shoulders",
+        "Holding breath"
+      ],
+      "caloriesBurnedPerMinute": 1.5,
+      "isBodyweight": true,
+      "poseKeypoints": ["hip", "knee", "ankle"],
+      "injuryModifications": [],
+      "alternativeExercises": ["ex_046", "ex_051"],
+      "progressionExercise": "ex_046",
+      "regressionExercise": "ex_047"
+    },
+    {
+      "id": "ex_048",
+      "name": "Cobra Pose",
+      "category": "yoga",
+      "subcategory": "yoga",
+      "muscleGroups": {
+        "primary": ["chest", "core", "shoulders"],
+        "secondary": ["lower_back", "arms"]
+      },
+      "equipment": ["yoga_mat"],
+      "difficulty": "beginner",
+      "workoutMode": ["home", "gym"],
+      "instructions": [
+        "Lie face down on mat",
+        "Hands under shoulders",
+        "Inhale press chest up",
+        "Keep lower body on ground",
+        "Shoulders back and down",
+        "Hold position"
+      ],
+      "formTips": [
+        "Shoulders away from ears",
+        "Gentle backbend",
+        "Press through hands"
+      ],
+      "commonMistakes": [
+        "Too deep arch",
+        "Shoulders hunched",
+        "Pressure on lower back"
+      ],
+      "caloriesBurnedPerMinute": 2.5,
+      "isBodyweight": true,
+      "poseKeypoints": ["shoulder", "hip", "wrist"],
+      "injuryModifications": [
+        {
+          "injury": "lower_back",
+          "modification": "Reduce arch depth significantly"
+        }
+      ],
+      "alternativeExercises": ["ex_046", "ex_049"],
+      "progressionExercise": "ex_049",
+      "regressionExercise": "ex_047"
+    },
+    {
+      "id": "ex_049",
+      "name": "Tree Pose",
+      "category": "yoga",
+      "subcategory": "yoga",
+      "muscleGroups": {
+        "primary": ["legs", "core", "balance"],
+        "secondary": ["shoulders", "hip_flexors"]
+      },
+      "equipment": ["yoga_mat"],
+      "difficulty": "beginner",
+      "workoutMode": ["home", "gym"],
+      "instructions": [
+        "Stand on one leg",
+        "Bend other leg placing foot on inner thigh",
+        "Hands in prayer at chest",
+        "Gaze at fixed point",
+        "Hold position"
+      ],
+      "formTips": [
+        "Level hips",
+        "Core engaged",
+        "Steady gaze",
+        "Shoulders relaxed"
+      ],
+      "commonMistakes": [
+        "Hips uneven",
+        "Standing leg locked",
+        "Tension in shoulders"
+      ],
+      "caloriesBurnedPerMinute": 2,
+      "isBodyweight": true,
+      "poseKeypoints": ["hip", "knee", "ankle"],
+      "injuryModifications": [
+        {
+          "injury": "knee",
+          "modification": "Foot on calf instead of thigh"
+        }
+      ],
+      "alternativeExercises": ["ex_046", "ex_044"],
+      "progressionExercise": "ex_044",
+      "regressionExercise": "ex_051"
+    },
+    {
+      "id": "ex_050",
+      "name": "Bridge Pose",
+      "category": "yoga",
+      "subcategory": "yoga",
+      "muscleGroups": {
+        "primary": ["glutes", "lower_back"],
+        "secondary": ["hamstrings", "core", "chest"]
+      },
+      "equipment": ["yoga_mat"],
+      "difficulty": "beginner",
+      "workoutMode": ["home", "gym"],
+      "instructions": [
+        "Lie on back knees bent",
+        "Feet flat hip-width apart",
+        "Lift hips up to sky",
+        "Interlace hands under back",
+        "Press shoulders down",
+        "Hold position"
+      ],
+      "formTips": [
+        "Full hip lift",
+        "Squeeze glutes",
+        "Open chest",
+        "Neutral neck"
+      ],
+      "commonMistakes": [
+        "Incomplete lift",
+        "Rib flare",
+        "Neck strain"
+      ],
+      "caloriesBurnedPerMinute": 3.5,
+      "isBodyweight": true,
+      "poseKeypoints": ["hip", "knee", "ankle"],
+      "injuryModifications": [
+        {
+          "injury": "lower_back",
+          "modification": "Reduce lift height or use block"
+        }
+      ],
+      "alternativeExercises": ["ex_028", "ex_047"],
+      "progressionExercise": "ex_028",
+      "regressionExercise": "ex_028"
+    },
+    {
+      "id": "ex_051",
+      "name": "Seated Forward Bend",
+      "category": "yoga",
+      "subcategory": "yoga",
+      "muscleGroups": {
+        "primary": ["hamstrings", "lower_back"],
+        "secondary": ["calves", "core"]
+      },
+      "equipment": ["yoga_mat"],
+      "difficulty": "beginner",
+      "workoutMode": ["home", "gym"],
+      "instructions": [
+        "Sit with legs extended forward",
+        "Hinge at hips folding forward",
+        "Reach toward feet",
+        "Relax into stretch",
+        "Hold position"
+      ],
+      "formTips": [
+        "Gentle forward fold",
+        "Relax shoulders",
+        "Steady breathing",
+        "No bouncing"
+      ],
+      "commonMistakes": [
+        "Forcing range",
+        "Rounding lower back",
+        "Bouncing movements"
+      ],
+      "caloriesBurnedPerMinute": 1.5,
+      "isBodyweight": true,
+      "poseKeypoints": ["hip", "knee", "ankle"],
+      "injuryModifications": [
+        {
+          "injury": "lower_back",
+          "modification": "Slight bend in knees or use strap"
+        }
+      ],
+      "alternativeExercises": ["ex_046", "ex_047"],
+      "progressionExercise": "ex_046",
+      "regressionExercise": "ex_047"
+    },
+    {
+      "id": "ex_052",
+      "name": "Corpse Pose (Shavasana)",
+      "category": "yoga",
+      "subcategory": "yoga",
+      "muscleGroups": {
+        "primary": ["rest", "recovery"],
+        "secondary": ["mental", "relaxation"]
+      },
+      "equipment": ["yoga_mat"],
+      "difficulty": "beginner",
+      "workoutMode": ["home", "gym"],
+      "instructions": [
+        "Lie flat on back",
+        "Legs extended feet shoulder-width",
+        "Arms at sides palms up",
+        "Close eyes and relax",
+        "Focus on breath",
+        "Hold position"
+      ],
+      "formTips": [
+        "Complete relaxation",
+        "No muscular effort",
+        "Steady breath",
+        "Mental awareness"
+      ],
+      "commonMistakes": [
+        "Muscle tension",
+        "Fidgeting",
+        "Task focus instead of relaxation"
+      ],
+      "caloriesBurnedPerMinute": 1,
+      "isBodyweight": true,
+      "poseKeypoints": [],
+      "injuryModifications": [
+        {
+          "injury": "lower_back",
+          "modification": "Pillow under knees"
+        }
+      ],
+      "alternativeExercises": [],
+      "progressionExercise": "ex_052",
+      "regressionExercise": "ex_052"
+    },
+    {
+      "id": "ex_053",
+      "name": "Basic Merengue Step",
+      "category": "cardio",
+      "subcategory": "dance",
+      "muscleGroups": {
+        "primary": ["legs", "core", "cardio"],
+        "secondary": ["hips", "balance"]
+      },
+      "equipment": [],
+      "difficulty": "beginner",
+      "workoutMode": ["home", "gym"],
+      "instructions": [
+        "Stand with feet together",
+        "Step side to side with rhythm",
+        "Transfer weight forward and back",
+        "Add hip motion",
+        "Continue fluid motion"
+      ],
+      "formTips": [
+        "Fluid hip movement",
+        "Maintain rhythm",
+        "Relax upper body",
+        "Keep contact with floor"
+      ],
+      "commonMistakes": [
+        "Stiff movement",
+        "Loss of rhythm",
+        "Too much upper body"
+      ],
+      "caloriesBurnedPerMinute": 6,
+      "isBodyweight": true,
+      "poseKeypoints": ["hip", "knee", "ankle"],
+      "injuryModifications": [
+        {
+          "injury": "knee",
+          "modification": "Reduce step depth"
+        }
+      ],
+      "alternativeExercises": ["ex_054", "ex_055"],
+      "progressionExercise": "ex_054",
+      "regressionExercise": "ex_053"
+    },
+    {
+      "id": "ex_054",
+      "name": "Salsa Step",
+      "category": "cardio",
+      "subcategory": "dance",
+      "muscleGroups": {
+        "primary": ["legs", "core", "cardio"],
+        "secondary": ["hips", "arms", "balance"]
+      },
+      "equipment": [],
+      "difficulty": "intermediate",
+      "workoutMode": ["home", "gym"],
+      "instructions": [
+        "Stand with feet together",
+        "Step forward with one foot",
+        "Rock back on other foot",
+        "Step back to center",
+        "Repeat reverse direction",
+        "Add arm and hip movements"
+      ],
+      "formTips": [
+        "Eight-count rhythm",
+        "Smooth transitions",
+        "Hip action from legs",
+        "Confident movement"
+      ],
+      "commonMistakes": [
+        "Stiff movements",
+        "Incorrect counting",
+        "Tension in upper body"
+      ],
+      "caloriesBurnedPerMinute": 7,
+      "isBodyweight": true,
+      "poseKeypoints": ["hip", "knee", "ankle"],
+      "injuryModifications": [
+        {
+          "injury": "knee",
+          "modification": "Slower pace or smaller movements"
+        }
+      ],
+      "alternativeExercises": ["ex_053", "ex_055"],
+      "progressionExercise": "ex_055",
+      "regressionExercise": "ex_053"
+    },
+    {
+      "id": "ex_055",
+      "name": "Cumbia",
+      "category": "cardio",
+      "subcategory": "dance",
+      "muscleGroups": {
+        "primary": ["legs", "core", "cardio"],
+        "secondary": ["hips", "arms", "balance"]
+      },
+      "equipment": [],
+      "difficulty": "intermediate",
+      "workoutMode": ["home", "gym"],
+      "instructions": [
+        "Stand with feet slightly apart",
+        "Sway hips side to side",
+        "Step forward and back",
+        "Add upper body movement",
+        "Continue rhythmic motion"
+      ],
+      "formTips": [
+        "Smooth hip motion",
+        "Fluid footwork",
+        "Connected upper and lower body",
+        "Rhythmic awareness"
+      ],
+      "commonMistakes": [
+        "Rigid movement",
+        "Loss of rhythm",
+        "Disconnected body"
+      ],
+      "caloriesBurnedPerMinute": 7,
+      "isBodyweight": true,
+      "poseKeypoints": ["hip", "knee", "ankle"],
+      "injuryModifications": [
+        {
+          "injury": "knee",
+          "modification": "Reduce movement amplitude"
+        }
+      ],
+      "alternativeExercises": ["ex_053", "ex_054"],
+      "progressionExercise": "ex_054",
+      "regressionExercise": "ex_053"
+    },
+    {
+      "id": "ex_056",
+      "name": "Jump Rope",
+      "category": "cardio",
+      "subcategory": "cardio",
+      "muscleGroups": {
+        "primary": ["legs", "cardio", "core"],
+        "secondary": ["shoulders", "calves", "arms"]
+      },
+      "equipment": ["jump_rope"],
+      "difficulty": "intermediate",
+      "workoutMode": ["gym", "home"],
+      "instructions": [
+        "Hold rope handles at sides",
+        "Rope passes over head then under feet",
+        "Jump with minimal knee bend",
+        "Land on balls of feet",
+        "Maintain consistent rhythm"
+      ],
+      "formTips": [
+        "Wrist rotation not arm circles",
+        "Upright posture",
+        "Soft landing",
+        "Consistent rhythm"
+      ],
+      "commonMistakes": [
+        "Too high arms",
+        "Heavy landings",
+        "Inconsistent rhythm",
+        "Upper body movement"
+      ],
+      "caloriesBurnedPerMinute": 12,
+      "isBodyweight": true,
+      "poseKeypoints": ["shoulder", "hip", "ankle"],
+      "injuryModifications": [
+        {
+          "injury": "knee",
+          "modification": "Reduce duration or speed"
+        }
+      ],
+      "alternativeExercises": ["ex_035", "ex_031"],
+      "progressionExercise": "ex_035",
+      "regressionExercise": "ex_039"
+    },
+    {
+      "id": "ex_057",
+      "name": "HIIT Circuit",
+      "category": "cardio",
+      "subcategory": "cardio",
+      "muscleGroups": {
+        "primary": ["cardio", "full_body"],
+        "secondary": ["core", "strength"]
+      },
+      "equipment": [],
+      "difficulty": "advanced",
+      "workoutMode": ["gym", "home"],
+      "instructions": [
+        "Perform 30 seconds burpees high intensity",
+        "10 seconds rest",
+        "30 seconds mountain climbers high intensity",
+        "10 seconds rest",
+        "30 seconds high knees high intensity",
+        "10 seconds rest",
+        "Repeat circuit 3-5 times"
+      ],
+      "formTips": [
+        "Maximal effort during work intervals",
+        "Proper form throughout",
+        "Quick transitions",
+        "Track progress"
+      ],
+      "commonMistakes": [
+        "Reduced intensity",
+        "Poor form under fatigue",
+        "Excessive rest periods"
+      ],
+      "caloriesBurnedPerMinute": 13,
+      "isBodyweight": true,
+      "poseKeypoints": ["shoulder", "hip", "knee"],
+      "injuryModifications": [
+        {
+          "injury": "knee",
+          "modification": "Extend rest periods or modify exercises"
+        }
+      ],
+      "alternativeExercises": ["ex_035", "ex_056"],
+      "progressionExercise": "ex_056",
+      "regressionExercise": "ex_035"
+    },
+    {
+      "id": "ex_058",
+      "name": "Cable Crunch",
+      "category": "core",
+      "subcategory": "core",
+      "muscleGroups": {
+        "primary": ["abs", "core"],
+        "secondary": ["shoulders"]
+      },
+      "equipment": ["cable_machine", "rope_handle"],
+      "difficulty": "beginner",
+      "workoutMode": ["gym"],
+      "instructions": [
+        "Kneel facing cable machine",
+        "Rope around neck shoulders",
+        "Crunch forward folding torso",
+        "Squeeze abs at bottom",
+        "Return to starting position"
+      ],
+      "formTips": [
+        "Crunch from abs not neck",
+        "Full range of motion",
+        "Controlled tempo"
+      ],
+      "commonMistakes": [
+        "Pulling with arms",
+        "Incomplete range",
+        "Too fast tempo"
+      ],
+      "caloriesBurnedPerMinute": 3.5,
+      "isBodyweight": false,
+      "poseKeypoints": ["shoulder", "hip"],
+      "injuryModifications": [
+        {
+          "injury": "neck",
+          "modification": "Lighter weight or reduce range"
+        }
+      ],
+      "alternativeExercises": ["ex_029", "ex_035"],
+      "progressionExercise": "ex_029",
+      "regressionExercise": "ex_029"
+    },
+    {
+      "id": "ex_059",
+      "name": "Ab Wheel Rollout",
+      "category": "core",
+      "subcategory": "core",
+      "muscleGroups": {
+        "primary": ["abs", "core", "shoulders"],
+        "secondary": ["chest", "arms"]
+      },
+      "equipment": ["ab_wheel"],
+      "difficulty": "advanced",
+      "workoutMode": ["gym", "home"],
+      "instructions": [
+        "Kneel holding ab wheel",
+        "Roll forward extending body",
+        "Full stretch at extension",
+        "Roll back to starting position",
+        "Control throughout"
+      ],
+      "formTips": [
+        "Full range of motion",
+        "Core engaged throughout",
+        "Controlled rolling"
+      ],
+      "commonMistakes": [
+        "Hips dropping",
+        "Jerky movements",
+        "Incomplete extension"
+      ],
+      "caloriesBurnedPerMinute": 6,
+      "isBodyweight": false,
+      "poseKeypoints": ["shoulder", "hip", "wrist"],
+      "injuryModifications": [
+        {
+          "injury": "lower_back",
+          "modification": "Reduce range or use wall for support"
+        }
+      ],
+      "alternativeExercises": ["ex_029", "ex_035"],
+      "progressionExercise": "ex_035",
+      "regressionExercise": "ex_029"
+    },
+    {
+      "id": "ex_060",
+      "name": "Push Press",
+      "category": "strength",
+      "subcategory": "shoulders",
+      "muscleGroups": {
+        "primary": ["shoulders", "triceps"],
+        "secondary": ["legs", "core"]
+      },
+      "equipment": ["barbell", "dumbbells"],
+      "difficulty": "intermediate",
+      "workoutMode": ["gym"],
+      "instructions": [
+        "Hold weight at shoulder height",
+        "Slight knee bend",
+        "Drive through legs extending",
+        "Press weight overhead",
+        "Lower to shoulder height"
+      ],
+      "formTips": [
+        "Explosive leg drive",
+        "Full range of motion",
+        "Controlled tempo"
+      ],
+      "commonMistakes": [
+        "Minimal leg involvement",
+        "Forward lean",
+        "Incomplete lockout"
+      ],
+      "caloriesBurnedPerMinute": 7,
+      "isBodyweight": false,
+      "poseKeypoints": ["shoulder", "elbow", "wrist"],
+      "injuryModifications": [
+        {
+          "injury": "shoulder",
+          "modification": "Reduce weight or leg drive emphasis"
+        }
+      ],
+      "alternativeExercises": ["ex_004", "ex_009"],
+      "progressionExercise": "ex_009",
+      "regressionExercise": "ex_004"
+    }
+  ]
+}
